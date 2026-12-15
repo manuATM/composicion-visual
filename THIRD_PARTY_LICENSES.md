@@ -9,7 +9,7 @@ Cada dependencia se pasa de «Prevista» a «Añadida» cuando entra en el proye
 | React, Vite, TypeScript                                      | Interfaz                                  | MIT, MIT, Apache-2.0                                            | Añadida: React 19.3.1 (MIT), Vite 8.4.3 (MIT), TypeScript 7.0.2 (Apache-2.0) |
 | Konva y react-konva                                          | Lienzo                                    | MIT                                                             | Prevista                                                                     |
 | Zustand, Immer                                               | Estado y deshacer                         | MIT                                                             | Prevista                                                                     |
-| zod                                                          | Esquema del estándar y del proyecto       | MIT                                                             | Prevista                                                                     |
+| zod | Esquema del estándar y del proyecto | MIT | Añadida: 4.6.7 (MIT, sin dependencias) |
 | spessasynth_lib y spessasynth_core                           | Síntesis                                  | Apache-2.0                                                      | Prevista                                                                     |
 | MuseScore_General.sf3                                        | Sonidos                                   | MIT (partes en dominio público o CC0)                           | Prevista                                                                     |
 | @tonejs/midi                                                 | MIDI                                      | MIT                                                             | Prevista                                                                     |
@@ -28,6 +28,7 @@ Cada dependencia se pasa de «Prevista» a «Añadida» cuando entra en el proye
 | iniconfig, pluggy, packaging, pygments, colorama             | Dependencias de pytest                    | MIT, MIT, Apache-2.0 o BSD-2-Clause, BSD-2-Clause, BSD-3-Clause | Añadida                                                                      |
 | uv_build                                                     | Construcción de los paquetes Python       | MIT o Apache-2.0                                                | Añadida: solo en construcción                                                |
 | lightningcss                                                 | Dependencia de Vite 8 (solo construcción) | MPL-2.0                                                         | Añadida: permitida por la regla de MPL; no va al bundle                      |
+| yaml | Lectura del estándar en YAML | ISC | Añadida: 2.9.1 (ISC, sin dependencias) |
 
 ## Avisos que hay que conservar
 

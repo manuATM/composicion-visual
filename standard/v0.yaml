@@ -48,7 +48,9 @@ palette:
 
 warmth:
   # convención propia: cálido = naranja, frío = azul verdoso; los grises son neutros
-  formula: "min(1, C*/40) · cos(h − 55°)"   # h = tono CIELAB en grados, atan2(b*, a*)
+  formula: "min(1, C*/chroma_full) · cos(h − hue_deg)"   # h = tono CIELAB en grados, atan2(b*, a*)
+  chroma_full: 40            # a partir de este croma la calidez ya no crece
+  hue_deg: 55                # tono más cálido: naranja
 
 angularity:
   presets:                   # formas de la biblioteca de la fase 0 [VALIDAR]

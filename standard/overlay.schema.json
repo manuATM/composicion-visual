@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "extends": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*@\\d+\\.\\d+\\.\\d+$"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "overrides": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z_]+(\\.[a-z_]+)+$"
+          },
+          "layer": {
+            "type": "string",
+            "enum": [
+              "structural",
+              "expressive"
+            ]
+          },
+          "visual": {
+            "type": "string",
+            "minLength": 1
+          },
+          "musical": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            ]
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "both",
+              "design_to_music"
+            ]
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^10\\.\\d{4,9}\\/\\S+$"
+            }
+          },
+          "fn": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {}
+          },
+          "tests": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^golden\\/[\\w*.-]+\\.json$"
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "unchanged": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z_]+(\\.[a-z_]+)+$"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "extends",
+    "overrides",
+    "unchanged"
+  ],
+  "additionalProperties": false
+}

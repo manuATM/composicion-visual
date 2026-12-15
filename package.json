@@ -15,7 +15,8 @@
     "format": "biome check --write .",
     "typecheck": "tsc -p tsconfig.json && pnpm -r --workspace-concurrency=1 typecheck",
     "typecheck:py": "pyright",
-    "check:licenses": "node tools/check-licenses.mjs"
+    "check:licenses": "node tools/check-licenses.mjs",
+    "standard:schema": "vitest run packages/engine/src/standard/json-schema.test.ts -u"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
