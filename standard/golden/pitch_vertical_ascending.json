@@ -1,0 +1,233 @@
+{
+  "case": "3",
+  "status": "provisional",
+  "rules": [
+    "pitch.vertical"
+  ],
+  "description": "Ocho círculos de izquierda a derecha, cada uno más alto que el anterior.",
+  "expected": "Alturas que nunca bajan, todas en Do mayor.",
+  "project": {
+    "id": "pitch_vertical_ascending",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "c1",
+          "kind": "shape",
+          "x": 0,
+          "y": 735.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c2",
+          "kind": "shape",
+          "x": 200,
+          "y": 645.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c3",
+          "kind": "shape",
+          "x": 400,
+          "y": 555.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c4",
+          "kind": "shape",
+          "x": 600,
+          "y": 465.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c5",
+          "kind": "shape",
+          "x": 800,
+          "y": 375.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c6",
+          "kind": "shape",
+          "x": 1000,
+          "y": 285.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c7",
+          "kind": "shape",
+          "x": 1200,
+          "y": 195.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c8",
+          "kind": "shape",
+          "x": 1400,
+          "y": 105.0,
+          "w": 60,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

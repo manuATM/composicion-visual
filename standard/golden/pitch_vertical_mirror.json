@@ -1,0 +1,234 @@
+{
+  "case": "4",
+  "status": "provisional",
+  "rules": [
+    "pitch.vertical",
+    "motif.repeat"
+  ],
+  "description": "Un motivo de cuatro elementos y, después, el mismo motivo reflejado en vertical.",
+  "expected": "La segunda frase es la inversión de la primera (intervalos de signo contrario, con un grado de tolerancia por la escala).",
+  "project": {
+    "id": "pitch_vertical_mirror",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "m1",
+          "kind": "shape",
+          "x": 0,
+          "y": 420.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m2",
+          "kind": "shape",
+          "x": 200,
+          "y": 348.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m3",
+          "kind": "shape",
+          "x": 400,
+          "y": 384.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m4",
+          "kind": "shape",
+          "x": 600,
+          "y": 312.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m5",
+          "kind": "shape",
+          "x": 800,
+          "y": 312.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m6",
+          "kind": "shape",
+          "x": 1000,
+          "y": 384.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m7",
+          "kind": "shape",
+          "x": 1200,
+          "y": 348.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "m8",
+          "kind": "shape",
+          "x": 1400,
+          "y": 420.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

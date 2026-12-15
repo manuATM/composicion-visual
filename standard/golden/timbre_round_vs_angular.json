@@ -1,0 +1,183 @@
+{
+  "case": "10",
+  "status": "provisional",
+  "rules": [
+    "timbre.angularity"
+  ],
+  "description": "Una voz de círculos arriba y otra de estrellas abajo, en gris (sin calidez).",
+  "expected": "Familia suave en la primera y áspera en la segunda.",
+  "project": {
+    "id": "timbre_round_vs_angular",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "c1",
+          "kind": "shape",
+          "x": 0,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c2",
+          "kind": "shape",
+          "x": 400,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "c3",
+          "kind": "shape",
+          "x": 800,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "circle",
+          "angularity": 0
+        },
+        {
+          "id": "s1",
+          "kind": "shape",
+          "x": 0,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "star",
+          "angularity": 0.95
+        },
+        {
+          "id": "s2",
+          "kind": "shape",
+          "x": 400,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "star",
+          "angularity": 0.95
+        },
+        {
+          "id": "s3",
+          "kind": "shape",
+          "x": 800,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "star",
+          "angularity": 0.95
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

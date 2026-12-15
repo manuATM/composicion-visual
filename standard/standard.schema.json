@@ -224,6 +224,18 @@
           ],
           "additionalProperties": false
         },
+        "background_max_share": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "chroma": {
+          "type": "string",
+          "enum": [
+            "mean_of_chroma",
+            "chroma_of_mean"
+          ]
+        },
         "neutral_chroma": {
           "type": "number",
           "minimum": 0
@@ -243,6 +255,8 @@
       },
       "required": [
         "weights",
+        "background_max_share",
+        "chroma",
         "neutral_chroma",
         "base_hue",
         "no_base_hue"

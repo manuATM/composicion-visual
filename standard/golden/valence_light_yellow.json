@@ -1,0 +1,145 @@
+{
+  "case": "8a",
+  "status": "provisional",
+  "rules": [
+    "character.valence"
+  ],
+  "description": "Paleta amarilla clara: fondo y formas en L* 90, a* −5, b* 70.",
+  "expected": "Modo mayor (V ≈ 2,16).",
+  "project": {
+    "id": "valence_light_yellow",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [
+        {
+          "id": "z1",
+          "x0": 0,
+          "x1": 1600,
+          "color": {
+            "L": 90,
+            "a": -5,
+            "b": 70
+          },
+          "role": "auto"
+        }
+      ],
+      "elements": [
+        {
+          "id": "e1",
+          "kind": "shape",
+          "x": 100,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 90,
+            "a": -5,
+            "b": 70
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "e2",
+          "kind": "shape",
+          "x": 500,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 90,
+            "a": -5,
+            "b": 70
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "e3",
+          "kind": "shape",
+          "x": 900,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 90,
+            "a": -5,
+            "b": 70
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "e4",
+          "kind": "shape",
+          "x": 1300,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 90,
+            "a": -5,
+            "b": 70
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

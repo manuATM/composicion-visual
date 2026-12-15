@@ -1,0 +1,203 @@
+{
+  "case": "6",
+  "status": "provisional",
+  "rules": [
+    "articulation.lines"
+  ],
+  "description": "Dos pares de formas a alturas muy distintas: el primero unido por una línea continua y el segundo por una discontinua.",
+  "expected": "El primer par ligado y el segundo picado, y cada par en la misma voz.",
+  "project": {
+    "id": "articulation_lines",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "p1a",
+          "kind": "shape",
+          "x": 0,
+          "y": 150.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "p1b",
+          "kind": "shape",
+          "x": 300,
+          "y": 600.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "p2a",
+          "kind": "shape",
+          "x": 800,
+          "y": 195.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "p2b",
+          "kind": "shape",
+          "x": 1100,
+          "y": 645.0,
+          "w": 100,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "l1",
+          "kind": "line",
+          "x": 50.0,
+          "y": 180.0,
+          "w": 300.0,
+          "h": 450.0,
+          "rotation": 0,
+          "fill": {
+            "L": 20,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 4,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "points": [
+            50.0,
+            180.0,
+            350.0,
+            630.0
+          ],
+          "connects": [
+            "p1a",
+            "p1b"
+          ]
+        },
+        {
+          "id": "l2",
+          "kind": "line",
+          "x": 850.0,
+          "y": 225.0,
+          "w": 300.0,
+          "h": 450.0,
+          "rotation": 0,
+          "fill": {
+            "L": 20,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 4,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "points": [
+            850.0,
+            225.0,
+            1150.0,
+            675.0
+          ],
+          "connects": [
+            "p2a",
+            "p2b"
+          ],
+          "dash": [
+            12,
+            8
+          ]
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

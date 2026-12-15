@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.571667,
+    "energy": 0,
+    "palette": {
+      "L": 50,
+      "a": 0,
+      "b": 35,
+      "C": 35
+    },
+    "tempo": 110,
+    "dynamics": "mf",
+    "zonePattern": "half",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "mixed",
+        "instrument": "alto_sax",
+        "program": 65,
+        "elementIds": [
+          "d1",
+          "d2",
+          "d3"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "function": "tonic",
+        "chord": "I",
+        "source": "zone",
+        "zoneId": "z1"
+      },
+      {
+        "index": 1,
+        "function": "tonic",
+        "chord": "I",
+        "source": "zone",
+        "zoneId": "z1"
+      },
+      {
+        "index": 2,
+        "function": "tonic",
+        "chord": "I",
+        "source": "zone",
+        "zoneId": "z1"
+      },
+      {
+        "index": 3,
+        "function": "tonic",
+        "chord": "I",
+        "source": "zone",
+        "zoneId": "z1"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 0.5,
+      "midi": 74,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "d1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "timbre.warmth",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 0,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 0,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 0,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 2,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 2,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 2,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 4,
+      "durationBeats": 1,
+      "midi": 74,
+      "velocity": 80,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "d2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "timbre.warmth",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 4,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 4,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 4,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 6,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 6,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 6,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 72,
+      "velocity": 112,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "d3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "timbre.warmth",
+        "character.energy",
+        "dynamics.size",
+        "correction.cadence"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 10,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 10,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 10,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 12,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 12,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 12,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 14,
+      "durationBeats": 2,
+      "midi": 64,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 14,
+      "durationBeats": 2,
+      "midi": 60,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    },
+    {
+      "voice": "zones",
+      "onsetBeats": 14,
+      "durationBeats": 2,
+      "midi": 55,
+      "velocity": 64,
+      "program": 24,
+      "instrument": "nylon_guitar",
+      "articulation": "normal",
+      "source": {
+        "zoneId": "z1"
+      },
+      "why": [
+        "harmony.zones",
+        "character.energy"
+      ]
+    }
+  ],
+  "warnings": []
+}

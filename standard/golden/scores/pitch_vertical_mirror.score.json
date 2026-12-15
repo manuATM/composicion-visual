@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.3825,
+    "energy": -0.8325,
+    "palette": {
+      "L": 65,
+      "a": 0,
+      "b": 0,
+      "C": 0
+    },
+    "tempo": 75.909195,
+    "dynamics": "p",
+    "zonePattern": "whole",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "mixed",
+        "instrument": "alto_sax",
+        "program": 65,
+        "elementIds": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 1,
+        "chord": "I",
+        "source": "auto"
+      },
+      {
+        "index": 2,
+        "chord": "IV",
+        "source": "auto"
+      },
+      {
+        "index": 3,
+        "function": "tonic",
+        "chord": "I",
+        "source": "cadence"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 1,
+      "midi": 74,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 2,
+      "durationBeats": 1,
+      "midi": 76,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 4,
+      "durationBeats": 1,
+      "midi": 76,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 6,
+      "durationBeats": 1,
+      "midi": 77,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m4"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 8,
+      "durationBeats": 1,
+      "midi": 77,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m5"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 10,
+      "durationBeats": 1,
+      "midi": 76,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m6"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 12,
+      "durationBeats": 1,
+      "midi": 76,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m7"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 14,
+      "durationBeats": 1,
+      "midi": 72,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "m8"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.cadence"
+      ]
+    }
+  ],
+  "warnings": []
+}

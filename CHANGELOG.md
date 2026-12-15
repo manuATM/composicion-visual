@@ -6,6 +6,9 @@ Formato: una sección por versión o por tarea cerrada, lo más nuevo arriba. Lo
 
 ### Añadido
 
+- T-0.2: motor v0 (`designToScore` en `packages/engine/src/engine/`). Tipos mínimos del proyecto (SPEC 7); extractores de rasgos visuales por nombre del bloque `features`; un intérprete por tipo de `fn`; el motor busca cada regla por el rasgo musical que produce, no por su id; voces con grupos a mano, líneas y DBSCAN; armonía por zonas, cadencia y Viterbi; acordes de zona que suenan; correcciones del bloque `correction`; `why[]` por nota y avisos. `rank_remap` (barajado) todavía da error: llega en P-0.5.
+- T-0.2: 15 casos dorados **provisionales** en `standard/golden/` (los 12 de su README, con el 8 y el 9 en dos variantes, y el 9c: rojo y verde saturados dan energía alta). Su salida completa está en `standard/golden/scores/`. Se aprueban al escucharlos en P-0.3; hasta entonces pueden cambiar. `pnpm golden:update` regenera las salidas.
+- T-0.2: pruebas de propiedades: 100 ejecuciones dan la misma salida; en 1.000 diseños aleatorios con semilla fija toda nota está en la escala, en el registro de su instrumento, con la duración mínima, sin pasar de 8 notas a la vez y sin solapes en las voces monofónicas.
 - T-0.1: esquema zod del estándar (`packages/engine/src/standard/`) con validación entre bloques y errores en español; `loadStandard('core' | 'shuffled')`, que devuelve el estándar inmutable con el barajado ya resuelto sobre v0; JSON Schema en `standard/standard.schema.json` y `standard/overlay.schema.json` (`pnpm standard:schema`); utilidades de color (sRGB ↔ CIELAB D65, C*, h°, calidez y z). Dependencias: zod y yaml.
 - T-0.0: monorepo con pnpm (`apps/web`, `packages/engine`, `packages/score-core`, `packages/audio`) y proyectos Python con uv (`experiment/analysis`, `services/analysis`); Vitest, Playwright, pytest, ruff, Biome y pyright; CI en GitHub Actions; `docs/ARCHITECTURE.md`; ADR 0001; comprobación de licencias (`pnpm check:licenses`) y de la firma en cada archivo de código.
 - Kit de inicio: `docs/SPEC.md`, `CLAUDE.md`, `PROMPTS.md`, `EMPEZAR-HOY.md`.
@@ -14,6 +17,8 @@ Formato: una sección por versión o por tarea cerrada, lo más nuevo arriba. Lo
 
 ### Cambiado
 
+- T-0.2, estándar `core` 0.1.0, bloque `palette` [VALIDAR]: `background_max_share: 0.3` (el fondo pesa como mucho el 30 % de la paleta) y `chroma: mean_of_chroma` (el C\* de la paleta es la media de los C\* ponderada por área, no el C\* de la media; así rojo y verde saturados no se anulan). Motivo: decisión del autor al aprobar P-0.2.
+- T-0.2: `docs/experimento/instrucciones-disenadores.md` dice que las líneas solo sirven para unir dos formas (una línea suelta no suena).
 - T-0.1, estándar `core` 0.1.0 sin cambio de versión: el bloque `warmth` lleva sus constantes como datos (`chroma_full: 40`, `hue_deg: 55`) para que el código no las escriba a mano. La fórmula y el resultado no cambian.
 - T-0.1: al resolver un estándar que hereda, si un override cambia el `type` de `fn`, `fn` se sustituye entera y la regla guarda la de la base en `base` (la necesita `rank_remap`). Si no lo cambia, `fn` se combina clave a clave, como dice `standard/README.md`.
 - T-0.0: regla de licencias ampliada respecto a SPEC 4 y 10 (ver ADR 0001).

@@ -22,11 +22,10 @@ import {
   standardSchema,
 } from './schema';
 
-export type DeepReadonly<T> = T extends (infer U)[]
-  ? readonly DeepReadonly<U>[]
-  : T extends object
-    ? { readonly [K in keyof T]: DeepReadonly<T[K]> }
-    : T;
+// un tipo mapeado homomórfico conserva las tuplas (los registros [lo, hi] siguen siendo pares)
+export type DeepReadonly<T> = T extends object
+  ? { readonly [K in keyof T]: DeepReadonly<T[K]> }
+  : T;
 
 export type Standard = DeepReadonly<ResolvedStandard>;
 

@@ -1,0 +1,184 @@
+{
+  "case": "11",
+  "status": "provisional",
+  "rules": [
+    "timbre.warmth",
+    "timbre.angularity"
+  ],
+  "description": "Dos voces de formas de angulosidad 0,40: una naranja arriba (calidez 1) y otra azul abajo (calidez −0,8).",
+  "expected": "Naranja, familia mixta (0,40 + 0,15); azul, familia suave (0,40 − 0,12).",
+  "project": {
+    "id": "timbre_warmth_shift",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "o1",
+          "kind": "shape",
+          "x": 0,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 65,
+            "a": 28.68,
+            "b": 40.96
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        },
+        {
+          "id": "o2",
+          "kind": "shape",
+          "x": 400,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 65,
+            "a": 28.68,
+            "b": 40.96
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        },
+        {
+          "id": "o3",
+          "kind": "shape",
+          "x": 800,
+          "y": 120.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 65,
+            "a": 28.68,
+            "b": 40.96
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        },
+        {
+          "id": "b1",
+          "kind": "shape",
+          "x": 0,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 45,
+            "a": 1.63,
+            "b": -49.97
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        },
+        {
+          "id": "b2",
+          "kind": "shape",
+          "x": 400,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 45,
+            "a": 1.63,
+            "b": -49.97
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        },
+        {
+          "id": "b3",
+          "kind": "shape",
+          "x": 800,
+          "y": 660.0,
+          "w": 120,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 45,
+            "a": 1.63,
+            "b": -49.97
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "polygon",
+          "angularity": 0.4
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

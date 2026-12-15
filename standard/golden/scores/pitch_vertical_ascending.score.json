@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.3825,
+    "energy": -0.8325,
+    "palette": {
+      "L": 65,
+      "a": 0,
+      "b": 0,
+      "C": 0
+    },
+    "tempo": 75.909195,
+    "dynamics": "p",
+    "zonePattern": "whole",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "soft",
+        "instrument": "flute",
+        "program": 73,
+        "elementIds": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "chord": "I",
+        "source": "auto"
+      },
+      {
+        "index": 1,
+        "chord": "IV",
+        "source": "auto"
+      },
+      {
+        "index": 2,
+        "chord": "I",
+        "source": "auto"
+      },
+      {
+        "index": 3,
+        "function": "tonic",
+        "chord": "I",
+        "source": "cadence"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 0.5,
+      "midi": 64,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 2,
+      "durationBeats": 0.5,
+      "midi": 67,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 4,
+      "durationBeats": 0.5,
+      "midi": 69,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 6,
+      "durationBeats": 0.5,
+      "midi": 72,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c4"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 8,
+      "durationBeats": 0.5,
+      "midi": 76,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c5"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 10,
+      "durationBeats": 0.5,
+      "midi": 79,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c6"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 12,
+      "durationBeats": 0.5,
+      "midi": 81,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c7"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 14,
+      "durationBeats": 0.5,
+      "midi": 84,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c8"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    }
+  ],
+  "warnings": []
+}

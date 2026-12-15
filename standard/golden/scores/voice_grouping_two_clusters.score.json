@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.3825,
+    "energy": -0.8325,
+    "palette": {
+      "L": 65,
+      "a": 0,
+      "b": 0,
+      "C": 0
+    },
+    "tempo": 75.909195,
+    "dynamics": "p",
+    "zonePattern": "whole",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "mixed",
+        "instrument": "alto_sax",
+        "program": 65,
+        "elementIds": [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      },
+      {
+        "role": "bass",
+        "family": "mixed",
+        "instrument": "cello",
+        "program": 42,
+        "elementIds": [
+          "b1",
+          "b2",
+          "b3"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 1,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 2,
+        "function": "tonic",
+        "chord": "I",
+        "source": "cadence"
+      },
+      {
+        "index": 3,
+        "chord": "I",
+        "source": "auto"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 2,
+      "midi": 71,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "t1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 0,
+      "durationBeats": 2,
+      "midi": 43,
+      "velocity": 49,
+      "program": 42,
+      "instrument": "cello",
+      "articulation": "normal",
+      "source": {
+        "elementId": "b1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 4,
+      "durationBeats": 2,
+      "midi": 71,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "t2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 4,
+      "durationBeats": 2,
+      "midi": 43,
+      "velocity": 49,
+      "program": 42,
+      "instrument": "cello",
+      "articulation": "normal",
+      "source": {
+        "elementId": "b2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 72,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "normal",
+      "source": {
+        "elementId": "t3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.cadence",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 8,
+      "durationBeats": 2,
+      "midi": 43,
+      "velocity": 49,
+      "program": 42,
+      "instrument": "cello",
+      "articulation": "normal",
+      "source": {
+        "elementId": "b3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap",
+        "correction.range"
+      ]
+    }
+  ],
+  "warnings": []
+}

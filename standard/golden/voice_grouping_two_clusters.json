@@ -1,0 +1,183 @@
+{
+  "case": "5",
+  "status": "provisional",
+  "rules": [
+    "voice.grouping"
+  ],
+  "description": "Tres rectángulos arriba y tres abajo, en los mismos momentos.",
+  "expected": "Dos voces: melodía arriba y bajo abajo.",
+  "project": {
+    "id": "voice_grouping_two_clusters",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "t1",
+          "kind": "shape",
+          "x": 0,
+          "y": 150.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "t2",
+          "kind": "shape",
+          "x": 400,
+          "y": 150.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "t3",
+          "kind": "shape",
+          "x": 800,
+          "y": 150.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "b1",
+          "kind": "shape",
+          "x": 0,
+          "y": 690.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "b2",
+          "kind": "shape",
+          "x": 400,
+          "y": 690.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "b3",
+          "kind": "shape",
+          "x": 800,
+          "y": 690.0,
+          "w": 200,
+          "h": 60,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

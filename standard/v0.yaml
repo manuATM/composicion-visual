@@ -42,6 +42,8 @@ features:
 
 palette:
   weights: { elements: 1.0, zones: 0.5, background: 0.5 }   # el fondo pesa la mitad para que no lo decida todo [VALIDAR]
+  background_max_share: 0.3  # el fondo nunca pasa del 30 % del peso total de la paleta [VALIDAR]
+  chroma: mean_of_chroma     # C* = media de los C* de cada color ponderada por área, no el C* de la media [VALIDAR]
   neutral_chroma: 8          # con C* < 8 un color no tiene tono (gris, blanco o negro)
   base_hue: largest_chromatic_element   # tono base: el color con tono que más área ocupa entre los elementos
   no_base_hue: auto          # sin tono base, las zonas se tratan como automáticas

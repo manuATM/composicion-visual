@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.3825,
+    "energy": -0.8325,
+    "palette": {
+      "L": 65,
+      "a": 0,
+      "b": 0,
+      "C": 0
+    },
+    "tempo": 75.909195,
+    "dynamics": "p",
+    "zonePattern": "whole",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "soft",
+        "instrument": "flute",
+        "program": 73,
+        "elementIds": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "role": "bass",
+        "family": "harsh",
+        "instrument": "tuba",
+        "program": 58,
+        "elementIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 1,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 2,
+        "function": "tonic",
+        "chord": "I",
+        "source": "cadence"
+      },
+      {
+        "index": 3,
+        "chord": "I",
+        "source": "auto"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 1.25,
+      "midi": 83,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 0,
+      "durationBeats": 1.25,
+      "midi": 31,
+      "velocity": 49,
+      "program": 58,
+      "instrument": "tuba",
+      "articulation": "normal",
+      "source": {
+        "elementId": "s1"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 4,
+      "durationBeats": 1.25,
+      "midi": 83,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 4,
+      "durationBeats": 1.25,
+      "midi": 31,
+      "velocity": 49,
+      "program": 58,
+      "instrument": "tuba",
+      "articulation": "normal",
+      "source": {
+        "elementId": "s2"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 8,
+      "durationBeats": 1.25,
+      "midi": 84,
+      "velocity": 49,
+      "program": 73,
+      "instrument": "flute",
+      "articulation": "normal",
+      "source": {
+        "elementId": "c3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.cadence"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 8,
+      "durationBeats": 1.25,
+      "midi": 31,
+      "velocity": 49,
+      "program": 58,
+      "instrument": "tuba",
+      "articulation": "normal",
+      "source": {
+        "elementId": "s3"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "correction.chord_snap"
+      ]
+    }
+  ],
+  "warnings": []
+}

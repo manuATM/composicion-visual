@@ -11,6 +11,9 @@ Página hecha por M.H.A.
 export const PACKAGE_NAME = '@cv/engine';
 
 export * from './color/lab';
+export { designToScore } from './engine/designToScore';
+export type * from './engine/score';
+export type * from './model/project';
 export { StandardError } from './standard/errors';
 export { overlayJsonSchema, standardJsonSchema } from './standard/json-schema';
 export {

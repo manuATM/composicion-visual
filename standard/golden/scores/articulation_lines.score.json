@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "standard": "core@0.1.0",
+    "tonic": "C",
+    "mode": "major",
+    "valence": 0.300707,
+    "energy": -0.789198,
+    "palette": {
+      "L": 61.792425,
+      "a": 0,
+      "b": 0,
+      "C": 0
+    },
+    "tempo": 77.102284,
+    "dynamics": "p",
+    "zonePattern": "whole",
+    "ensemble": "experiment",
+    "durationBeats": 16,
+    "voices": [
+      {
+        "role": "melody",
+        "family": "mixed",
+        "instrument": "alto_sax",
+        "program": 65,
+        "elementIds": [
+          "p1a",
+          "p1b"
+        ]
+      },
+      {
+        "role": "bass",
+        "family": "mixed",
+        "instrument": "cello",
+        "program": 42,
+        "elementIds": [
+          "p2a",
+          "p2b"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "index": 0,
+        "chord": "V",
+        "source": "auto"
+      },
+      {
+        "index": 1,
+        "chord": "I",
+        "source": "auto"
+      },
+      {
+        "index": 2,
+        "function": "tonic",
+        "chord": "I",
+        "source": "cadence"
+      },
+      {
+        "index": 3,
+        "chord": "I",
+        "source": "auto"
+      }
+    ]
+  },
+  "events": [
+    {
+      "voice": "melody",
+      "onsetBeats": 0,
+      "durationBeats": 3,
+      "midi": 71,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "legato",
+      "source": {
+        "elementId": "p1a"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "articulation.lines",
+        "correction.range"
+      ]
+    },
+    {
+      "voice": "melody",
+      "onsetBeats": 3,
+      "durationBeats": 1,
+      "midi": 67,
+      "velocity": 49,
+      "program": 65,
+      "instrument": "alto_sax",
+      "articulation": "legato",
+      "source": {
+        "elementId": "p1b"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "articulation.lines"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 8,
+      "durationBeats": 0.5,
+      "midi": 48,
+      "velocity": 49,
+      "program": 42,
+      "instrument": "cello",
+      "articulation": "staccato",
+      "source": {
+        "elementId": "p2a"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "articulation.lines",
+        "correction.chord_snap"
+      ]
+    },
+    {
+      "voice": "bass",
+      "onsetBeats": 11,
+      "durationBeats": 0.5,
+      "midi": 47,
+      "velocity": 49,
+      "program": 42,
+      "instrument": "cello",
+      "articulation": "staccato",
+      "source": {
+        "elementId": "p2b"
+      },
+      "why": [
+        "time.onset",
+        "time.duration",
+        "pitch.vertical",
+        "voice.grouping",
+        "timbre.angularity",
+        "character.energy",
+        "dynamics.size",
+        "articulation.lines",
+        "correction.range"
+      ]
+    }
+  ],
+  "warnings": []
+}

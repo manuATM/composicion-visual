@@ -169,6 +169,8 @@ const standardShape = {
   features: z.record(z.string().min(1), z.string()),
   palette: z.strictObject({
     weights: z.strictObject({ elements: nonNeg, zones: nonNeg, background: nonNeg }),
+    background_max_share: z.number().min(0).max(1),
+    chroma: z.enum(['mean_of_chroma', 'chroma_of_mean']),
     neutral_chroma: nonNeg,
     base_hue: z.enum(['largest_chromatic_element']),
     no_base_hue: z.enum(['auto']),

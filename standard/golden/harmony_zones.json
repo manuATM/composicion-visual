@@ -1,0 +1,167 @@
+{
+  "case": "7",
+  "status": "provisional",
+  "rules": [
+    "harmony.zones"
+  ],
+  "description": "Formas naranjas y tres zonas en los compases 1 a 3: mismo tono, tono a 60° y tono a 180°; el compás 4 sin zona.",
+  "expected": "Acordes I, IV y V en los compases 1 a 3, y I en el 4 por la cadencia.",
+  "project": {
+    "id": "harmony_zones",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [
+        {
+          "id": "z1",
+          "x0": 0,
+          "x1": 400,
+          "color": {
+            "L": 90,
+            "a": 9.39,
+            "b": 17.66
+          },
+          "role": "auto"
+        },
+        {
+          "id": "z2",
+          "x0": 400,
+          "x1": 800,
+          "color": {
+            "L": 90,
+            "a": -10.6,
+            "b": 16.96
+          },
+          "role": "auto"
+        },
+        {
+          "id": "z3",
+          "x0": 800,
+          "x1": 1200,
+          "color": {
+            "L": 90,
+            "a": -9.39,
+            "b": -17.66
+          },
+          "role": "auto"
+        }
+      ],
+      "elements": [
+        {
+          "id": "o1",
+          "kind": "shape",
+          "x": 100,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 70,
+            "a": 33.8,
+            "b": 63.57
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "o2",
+          "kind": "shape",
+          "x": 500,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 70,
+            "a": 33.8,
+            "b": 63.57
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "o3",
+          "kind": "shape",
+          "x": 900,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 70,
+            "a": 33.8,
+            "b": 63.57
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "o4",
+          "kind": "shape",
+          "x": 1300,
+          "y": 390.0,
+          "w": 200,
+          "h": 120,
+          "rotation": 0,
+          "fill": {
+            "L": 70,
+            "a": 33.8,
+            "b": 63.57
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

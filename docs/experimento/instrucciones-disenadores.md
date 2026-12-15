@@ -9,6 +9,7 @@ Tres personas hacen 10 diseños cada una en el lienzo de la fase 0. Mejor que no
 > **Cómo**
 >
 > - Cada diseño es una composición abstracta de 16:9 con las formas, líneas, texturas, textos y colores de la herramienta. No hace falta que represente nada.
+> - Las líneas solo sirven para unir dos formas: dibújalas siempre de una forma a otra. Una línea suelta no cuenta.
 > - Dedica a cada uno unos 5 o 10 minutos. No hace falta ser diseñador.
 > - Haz diseños variados: unos con pocos elementos y otros con muchos; fondos blancos y fondos de color; paletas suaves y paletas fuertes; composiciones ordenadas y otras más libres.
 > - **Calidad variada a propósito:** 3 de los que estés orgulloso, 4 normales y 3 hechos deprisa y sin cuidado, aunque sin llegar a lo absurdo.

@@ -1,0 +1,83 @@
+{
+  "case": "2",
+  "status": "provisional",
+  "rules": [
+    "time.rest"
+  ],
+  "description": "Dos rectángulos de 4 pulsos separados por un hueco de 1/8 del lienzo.",
+  "expected": "Un silencio de 2 pulsos entre las dos notas.",
+  "project": {
+    "id": "time_rest_gap",
+    "schemaVersion": 1,
+    "standard": {
+      "id": "core",
+      "version": "0.1.0"
+    },
+    "canvas": {
+      "width": 1600,
+      "height": 900,
+      "durationBeats": 16,
+      "palette": [],
+      "zones": [],
+      "elements": [
+        {
+          "id": "r1",
+          "kind": "shape",
+          "x": 0,
+          "y": 400.0,
+          "w": 400,
+          "h": 100,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        },
+        {
+          "id": "r2",
+          "kind": "shape",
+          "x": 600,
+          "y": 400.0,
+          "w": 400,
+          "h": 100,
+          "rotation": 0,
+          "fill": {
+            "L": 50,
+            "a": 0,
+            "b": 0
+          },
+          "strokeWidth": 0,
+          "opacity": 1,
+          "music": {
+            "derived": {
+              "onsetBeats": 0,
+              "durationBeats": 0.25,
+              "velocity": 80
+            }
+          },
+          "path": "rect",
+          "angularity": 0.5
+        }
+      ],
+      "groups": []
+    },
+    "settings": {
+      "ensemble": "experiment",
+      "detail": "notes"
+    },
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z"
+  }
+}

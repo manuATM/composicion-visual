@@ -102,3 +102,6 @@ export function zLab(lab: Lab, ref: LabReference) {
     C: zScore(chroma(lab), ref.C),
   };
 }
+
+/** Diferencia de color CIE76: distancia euclídea en CIELAB. */
+export const deltaE76 = (p: Lab, q: Lab) => Math.hypot(p.L - q.L, p.a - q.a, p.b - q.b);
