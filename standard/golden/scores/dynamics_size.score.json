@@ -65,7 +65,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 0.5,
-      "midi": 74,
+      "midi": 72,
       "velocity": 49,
       "program": 65,
       "instrument": "alto_sax",
@@ -190,7 +190,7 @@
       "voice": "melody",
       "onsetBeats": 4,
       "durationBeats": 1,
-      "midi": 74,
+      "midi": 72,
       "velocity": 80,
       "program": 65,
       "instrument": "alto_sax",
@@ -331,8 +331,7 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size",
-        "correction.cadence"
+        "dynamics.size"
       ]
     },
     {

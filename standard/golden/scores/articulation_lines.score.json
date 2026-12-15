@@ -24,15 +24,7 @@
         "program": 65,
         "elementIds": [
           "p1a",
-          "p1b"
-        ]
-      },
-      {
-        "role": "bass",
-        "family": "mixed",
-        "instrument": "cello",
-        "program": 42,
-        "elementIds": [
+          "p1b",
           "p2a",
           "p2b"
         ]
@@ -41,12 +33,12 @@
     "bars": [
       {
         "index": 0,
-        "chord": "V",
+        "chord": "ii",
         "source": "auto"
       },
       {
         "index": 1,
-        "chord": "I",
+        "chord": "V",
         "source": "auto"
       },
       {
@@ -67,7 +59,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 3,
-      "midi": 71,
+      "midi": 81,
       "velocity": 49,
       "program": 65,
       "instrument": "alto_sax",
@@ -83,15 +75,14 @@
         "timbre.angularity",
         "character.energy",
         "dynamics.size",
-        "articulation.lines",
-        "correction.range"
+        "articulation.lines"
       ]
     },
     {
       "voice": "melody",
       "onsetBeats": 3,
       "durationBeats": 1,
-      "midi": 67,
+      "midi": 65,
       "velocity": 49,
       "program": 65,
       "instrument": "alto_sax",
@@ -111,13 +102,13 @@
       ]
     },
     {
-      "voice": "bass",
+      "voice": "melody",
       "onsetBeats": 8,
       "durationBeats": 0.5,
-      "midi": 48,
+      "midi": 79,
       "velocity": 49,
-      "program": 42,
-      "instrument": "cello",
+      "program": 65,
+      "instrument": "alto_sax",
       "articulation": "staccato",
       "source": {
         "elementId": "p2a"
@@ -130,18 +121,17 @@
         "timbre.angularity",
         "character.energy",
         "dynamics.size",
-        "articulation.lines",
-        "correction.chord_snap"
+        "articulation.lines"
       ]
     },
     {
-      "voice": "bass",
+      "voice": "melody",
       "onsetBeats": 11,
       "durationBeats": 0.5,
-      "midi": 47,
+      "midi": 64,
       "velocity": 49,
-      "program": 42,
-      "instrument": "cello",
+      "program": 65,
+      "instrument": "alto_sax",
       "articulation": "staccato",
       "source": {
         "elementId": "p2b"
@@ -154,8 +144,7 @@
         "timbre.angularity",
         "character.energy",
         "dynamics.size",
-        "articulation.lines",
-        "correction.range"
+        "articulation.lines"
       ]
     }
   ],

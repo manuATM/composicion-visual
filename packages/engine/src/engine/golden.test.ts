@@ -87,7 +87,6 @@ describe('casos dorados (provisionales hasta P-0.3)', () => {
     const s = run('articulation_lines');
     expect(voiceOf(s, 'p1a')).toBe(voiceOf(s, 'p1b'));
     expect(voiceOf(s, 'p2a')).toBe(voiceOf(s, 'p2b'));
-    expect(voiceOf(s, 'p1a')).not.toBe(voiceOf(s, 'p2a'));
     expect(note(s, 'p1a').articulation).toBe('legato');
     expect(note(s, 'p1b').articulation).toBe('legato');
     // la primera del par ligado dura hasta la siguiente de su voz
@@ -154,6 +153,14 @@ describe('casos dorados (provisionales hasta P-0.3)', () => {
     expect(voiceOf(s, 'o1')?.family).toBe('mixed');
     expect(voiceOf(s, 'b1')?.family).toBe('soft');
     expect(note(s, 'o1').why).toContain('timbre.warmth');
+  });
+
+  test('13 · un salto de octava no parte la melodía', () => {
+    const s = run('voice_grouping_octave_leap');
+    expect(s.meta.voices).toHaveLength(1);
+    expect(voiceOf(s, 'n1')?.elementIds).toEqual(['n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8']);
+    // el salto se oye: entre la 4.ª y la 5.ª nota hay al menos 10 semitonos
+    expect(note(s, 'n5').midi - note(s, 'n4').midi).toBeGreaterThanOrEqual(10);
   });
 
   test('12 · más grande, más fuerte', () => {

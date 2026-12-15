@@ -37,12 +37,12 @@
     "bars": [
       {
         "index": 0,
-        "chord": "I",
+        "chord": "ii",
         "source": "auto"
       },
       {
         "index": 1,
-        "chord": "IV",
+        "chord": "V",
         "source": "auto"
       },
       {
@@ -63,7 +63,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 0.5,
-      "midi": 64,
+      "midi": 62,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -85,7 +85,7 @@
       "voice": "melody",
       "onsetBeats": 2,
       "durationBeats": 0.5,
-      "midi": 67,
+      "midi": 64,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -107,7 +107,7 @@
       "voice": "melody",
       "onsetBeats": 4,
       "durationBeats": 0.5,
-      "midi": 69,
+      "midi": 67,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -129,7 +129,7 @@
       "voice": "melody",
       "onsetBeats": 6,
       "durationBeats": 0.5,
-      "midi": 72,
+      "midi": 71,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -151,7 +151,7 @@
       "voice": "melody",
       "onsetBeats": 8,
       "durationBeats": 0.5,
-      "midi": 76,
+      "midi": 74,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -173,7 +173,7 @@
       "voice": "melody",
       "onsetBeats": 10,
       "durationBeats": 0.5,
-      "midi": 79,
+      "midi": 76,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -195,7 +195,7 @@
       "voice": "melody",
       "onsetBeats": 12,
       "durationBeats": 0.5,
-      "midi": 81,
+      "midi": 79,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -232,7 +232,8 @@
         "voice.grouping",
         "timbre.angularity",
         "character.energy",
-        "dynamics.size"
+        "dynamics.size",
+        "correction.cadence"
       ]
     }
   ],

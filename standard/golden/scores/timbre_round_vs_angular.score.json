@@ -43,12 +43,12 @@
     "bars": [
       {
         "index": 0,
-        "chord": "V",
+        "chord": "ii",
         "source": "auto"
       },
       {
         "index": 1,
-        "chord": "V",
+        "chord": "IV",
         "source": "auto"
       },
       {
@@ -69,7 +69,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 1.25,
-      "midi": 83,
+      "midi": 81,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -91,7 +91,7 @@
       "voice": "bass",
       "onsetBeats": 0,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 38,
       "velocity": 49,
       "program": 58,
       "instrument": "tuba",
@@ -106,15 +106,14 @@
         "voice.grouping",
         "timbre.angularity",
         "character.energy",
-        "dynamics.size",
-        "correction.chord_snap"
+        "dynamics.size"
       ]
     },
     {
       "voice": "melody",
       "onsetBeats": 4,
       "durationBeats": 1.25,
-      "midi": 83,
+      "midi": 81,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -136,7 +135,7 @@
       "voice": "bass",
       "onsetBeats": 4,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 36,
       "velocity": 49,
       "program": 58,
       "instrument": "tuba",
@@ -159,7 +158,7 @@
       "voice": "melody",
       "onsetBeats": 8,
       "durationBeats": 1.25,
-      "midi": 84,
+      "midi": 79,
       "velocity": 49,
       "program": 73,
       "instrument": "flute",
@@ -182,7 +181,7 @@
       "voice": "bass",
       "onsetBeats": 8,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 36,
       "velocity": 49,
       "program": 58,
       "instrument": "tuba",

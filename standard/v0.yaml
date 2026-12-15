@@ -76,7 +76,7 @@ voices:
     "2": [melody, bass]
     "3": [melody, harmony, bass]
     "4": [melody, countermelody, harmony, bass]
-  register_center_midi: { melody: 74, countermelody: 67, harmony: 60, bass: 43 }   # [VALIDAR]
+  register_center_midi: { melody: 72, countermelody: 67, harmony: 60, bass: 48 }   # [VALIDAR]
   monophonic: [melody, bass] # en estas voces una nota corta la anterior
   max_simultaneous: { countermelody: 2, harmony: 3 }
 
@@ -84,8 +84,8 @@ grouping:
   manual_groups_first: true
   algorithm: dbscan
   # distancia con pesos: el tiempo (x) separa poco y la altura (y) mucho
-  weights: { x: 0.25, y: 1.0, delta_e: 0.004, angularity: 0.2 }
-  eps: 0.12
+  weights: { x: 0.1, y: 0.25, delta_e: 0.002, angularity: 0.2 }   # [VALIDAR] con y 0,25 una voz se parte a partir de unos 14 semitonos
+  eps: 0.12                  # [VALIDAR]
   min_samples: 1
   lines_join: true           # dos elementos unidos por una línea van a la misma voz
   merge_until_max: true      # con más de 4 grupos, el más pequeño se une al más cercano en altura

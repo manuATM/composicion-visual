@@ -20,6 +20,7 @@ Supuestos comunes: lienzo de 1600 × 900, 16 pulsos, tonalidad de Do, conjunto `
 | 9c | `energy_red_green.json` | Mitad roja y mitad verde, las dos saturadas | Energía alta (tempo de 140 o más): el C\* de la paleta es la media de los C\* |
 | 10 | `timbre_round_vs_angular.json` | Una voz de círculos y otra de estrellas | Familia suave en la primera y áspera en la segunda |
 | 11 | `timbre_warmth_shift.json` | Dos voces de angulosidad 0,40: una naranja y otra azul | Naranja, familia mixta (0,40 + 0,15); azul, familia suave (0,40 − 0,12) |
+| 13 | `voice_grouping_octave_leap.json` | Una melodía de 8 formas del mismo color con un salto de octava en medio | Una sola voz |
 | 12 | `dynamics_size.json` | Tres elementos iguales salvo el área: 1/4, 1 y 4 veces la mediana | Dinámica de −2, 0 y +2 escalones sobre la general |
 
 Cifras de referencia para comprobar a mano, con la referencia del YAML:

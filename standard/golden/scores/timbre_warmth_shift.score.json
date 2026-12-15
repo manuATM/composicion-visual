@@ -43,12 +43,12 @@
     "bars": [
       {
         "index": 0,
-        "chord": "V",
+        "chord": "ii",
         "source": "auto"
       },
       {
         "index": 1,
-        "chord": "V",
+        "chord": "IV",
         "source": "auto"
       },
       {
@@ -69,7 +69,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 1.25,
-      "midi": 71,
+      "midi": 81,
       "velocity": 64,
       "program": 65,
       "instrument": "alto_sax",
@@ -85,15 +85,14 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size",
-        "correction.range"
+        "dynamics.size"
       ]
     },
     {
       "voice": "bass",
       "onsetBeats": 0,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 38,
       "velocity": 64,
       "program": 32,
       "instrument": "acoustic_bass",
@@ -109,15 +108,14 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size",
-        "correction.chord_snap"
+        "dynamics.size"
       ]
     },
     {
       "voice": "melody",
       "onsetBeats": 4,
       "durationBeats": 1.25,
-      "midi": 71,
+      "midi": 81,
       "velocity": 64,
       "program": 65,
       "instrument": "alto_sax",
@@ -133,15 +131,14 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size",
-        "correction.range"
+        "dynamics.size"
       ]
     },
     {
       "voice": "bass",
       "onsetBeats": 4,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 36,
       "velocity": 64,
       "program": 32,
       "instrument": "acoustic_bass",
@@ -165,7 +162,7 @@
       "voice": "melody",
       "onsetBeats": 8,
       "durationBeats": 1.25,
-      "midi": 72,
+      "midi": 79,
       "velocity": 64,
       "program": 65,
       "instrument": "alto_sax",
@@ -182,15 +179,14 @@
         "timbre.warmth",
         "character.energy",
         "dynamics.size",
-        "correction.cadence",
-        "correction.range"
+        "correction.cadence"
       ]
     },
     {
       "voice": "bass",
       "onsetBeats": 8,
       "durationBeats": 1.25,
-      "midi": 31,
+      "midi": 36,
       "velocity": 64,
       "program": 32,
       "instrument": "acoustic_bass",

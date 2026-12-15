@@ -32,12 +32,12 @@
     "bars": [
       {
         "index": 0,
-        "chord": "ii",
+        "chord": "IV",
         "source": "auto"
       },
       {
         "index": 1,
-        "chord": "V",
+        "chord": "I",
         "source": "auto"
       },
       {
@@ -58,7 +58,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 1,
-      "midi": 74,
+      "midi": 72,
       "velocity": 33,
       "program": 65,
       "instrument": "alto_sax",
@@ -80,7 +80,7 @@
       "voice": "melody",
       "onsetBeats": 4,
       "durationBeats": 2,
-      "midi": 74,
+      "midi": 72,
       "velocity": 49,
       "program": 65,
       "instrument": "alto_sax",
@@ -117,8 +117,7 @@
         "voice.grouping",
         "timbre.angularity",
         "character.energy",
-        "dynamics.size",
-        "correction.cadence"
+        "dynamics.size"
       ]
     }
   ],

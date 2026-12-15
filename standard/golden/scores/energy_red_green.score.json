@@ -23,24 +23,7 @@
         "instrument": "alto_sax",
         "program": 65,
         "elementIds": [
-          "e1"
-        ]
-      },
-      {
-        "role": "countermelody",
-        "family": "mixed",
-        "instrument": "cello",
-        "program": 42,
-        "elementIds": [
-          "e2"
-        ]
-      },
-      {
-        "role": "harmony",
-        "family": "mixed",
-        "instrument": "nylon_guitar",
-        "program": 24,
-        "elementIds": [
+          "e1",
           "e3"
         ]
       },
@@ -50,6 +33,7 @@
         "instrument": "cello",
         "program": 42,
         "elementIds": [
+          "e2",
           "e4"
         ]
       }
@@ -157,8 +141,7 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size",
-        "correction.cadence"
+        "dynamics.size"
       ]
     },
     {
@@ -366,10 +349,10 @@
       ]
     },
     {
-      "voice": "countermelody",
+      "voice": "bass",
       "onsetBeats": 5,
       "durationBeats": 2,
-      "midi": 67,
+      "midi": 48,
       "velocity": 112,
       "program": 42,
       "instrument": "cello",
@@ -593,13 +576,13 @@
       ]
     },
     {
-      "voice": "harmony",
+      "voice": "melody",
       "onsetBeats": 9,
       "durationBeats": 2,
-      "midi": 60,
+      "midi": 71,
       "velocity": 112,
-      "program": 24,
-      "instrument": "nylon_guitar",
+      "program": 65,
+      "instrument": "alto_sax",
       "articulation": "normal",
       "source": {
         "elementId": "e3"
@@ -612,7 +595,8 @@
         "timbre.angularity",
         "timbre.warmth",
         "character.energy",
-        "dynamics.size"
+        "dynamics.size",
+        "correction.cadence"
       ]
     },
     {
@@ -826,7 +810,7 @@
       "voice": "bass",
       "onsetBeats": 13,
       "durationBeats": 2,
-      "midi": 43,
+      "midi": 48,
       "velocity": 112,
       "program": 42,
       "instrument": "cello",

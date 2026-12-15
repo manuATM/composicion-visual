@@ -93,7 +93,19 @@ describe('paleta', () => {
 
 describe('voces', () => {
   test('nunca más de 4 voces: las sobrantes se funden', () => {
-    const p = design([0.1, 0.3, 0.5, 0.7, 0.9].map((cy, i) => shape(`s${i}`, i * 300, cy)));
+    // cinco colores muy distintos (ΔE > 60 entre cualquier par): cada forma sería una voz
+    const fills = [
+      { L: 0, a: 0, b: 0 },
+      { L: 100, a: 0, b: 0 },
+      { L: 53, a: 80, b: 67 },
+      { L: 46, a: -52, b: 50 },
+      { L: 30, a: 68, b: -112 },
+    ];
+    const p = design(
+      [0.1, 0.3, 0.5, 0.7, 0.9].map((cy, i) =>
+        shape(`s${i}`, i * 300, cy, { fill: fills[i] ?? GRAY }),
+      ),
+    );
     expect(run(p).meta.voices.map((v) => v.role)).toEqual([
       'melody',
       'countermelody',
@@ -174,7 +186,8 @@ describe('armonía en menor', () => {
   test('durante V el séptimo grado sube medio tono', () => {
     const blue = { L: 25, a: 10, b: -45 };
     // una sola nota, en Si bemol (70) sin corregir, bajo una zona de dominante fijada a mano
-    const el = shape('a', 0, 0.5 + (70 - 74) / 30, { fill: blue });
+    const center = std.voices.register_center_midi.melody;
+    const el = shape('a', 0, 0.5 + (70 - center) / 30, { fill: blue });
     const p = design(
       [el],
       [

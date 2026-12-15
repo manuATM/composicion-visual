@@ -7,6 +7,7 @@ Formato: una sección por versión o por tarea cerrada, lo más nuevo arriba. Lo
 ### Añadido
 
 - T-0.2: motor v0 (`designToScore` en `packages/engine/src/engine/`). Tipos mínimos del proyecto (SPEC 7); extractores de rasgos visuales por nombre del bloque `features`; un intérprete por tipo de `fn`; el motor busca cada regla por el rasgo musical que produce, no por su id; voces con grupos a mano, líneas y DBSCAN; armonía por zonas, cadencia y Viterbi; acordes de zona que suenan; correcciones del bloque `correction`; `why[]` por nota y avisos. `rank_remap` (barajado) todavía da error: llega en P-0.5.
+- Caso dorado 13 (`voice_grouping_octave_leap.json`): una melodía con un salto de octava queda en una sola voz.
 - T-0.2: 15 casos dorados **provisionales** en `standard/golden/` (los 12 de su README, con el 8 y el 9 en dos variantes, y el 9c: rojo y verde saturados dan energía alta). Su salida completa está en `standard/golden/scores/`. Se aprueban al escucharlos en P-0.3; hasta entonces pueden cambiar. `pnpm golden:update` regenera las salidas.
 - T-0.2: pruebas de propiedades: 100 ejecuciones dan la misma salida; en 1.000 diseños aleatorios con semilla fija toda nota está en la escala, en el registro de su instrumento, con la duración mínima, sin pasar de 8 notas a la vez y sin solapes en las voces monofónicas.
 - T-0.1: esquema zod del estándar (`packages/engine/src/standard/`) con validación entre bloques y errores en español; `loadStandard('core' | 'shuffled')`, que devuelve el estándar inmutable con el barajado ya resuelto sobre v0; JSON Schema en `standard/standard.schema.json` y `standard/overlay.schema.json` (`pnpm standard:schema`); utilidades de color (sRGB ↔ CIELAB D65, C*, h°, calidez y z). Dependencias: zod y yaml.
@@ -17,6 +18,11 @@ Formato: una sección por versión o por tarea cerrada, lo más nuevo arriba. Lo
 
 ### Cambiado
 
+- Estándar `core` 0.1.0, ajuste antes de P-0.3 [VALIDAR]. Motivo: decisión del autor tras ver los casos dorados de P-0.2.
+  - `voices.register_center_midi`: melody 74 → 72, countermelody 67, harmony 60, bass 43 → 48. Los centros caen en notas del acorde de tónica, para que una forma a media altura no empuje la armonía hacia la dominante, como hacía el Re.
+  - `grouping.weights`: x 0,25 → 0,1, y 1,0 → 0,25, delta_e 0,004 → 0,002 (angulosidad 0,2 y eps 0,12 sin cambios). El tiempo y el color separan menos voces, y una voz solo se parte con saltos de unos 14 semitonos o más (antes, unos 3,6): un salto de octava ya no parte la melodía.
+  - Cambian las salidas de los casos dorados (regeneradas con `pnpm golden:update`, todos siguen provisionales). Voces: caso 4, 1; caso 5, 2; caso 6, 1 (antes 2); caso 9c, 2 (antes 4); caso 13 nuevo, 1.
+- Caso dorado 6: la prueba ya no exige que los dos pares vayan en voces distintas; solo lo que pide el README.
 - T-0.2, estándar `core` 0.1.0, bloque `palette` [VALIDAR]: `background_max_share: 0.3` (el fondo pesa como mucho el 30 % de la paleta) y `chroma: mean_of_chroma` (el C\* de la paleta es la media de los C\* ponderada por área, no el C\* de la media; así rojo y verde saturados no se anulan). Motivo: decisión del autor al aprobar P-0.2.
 - T-0.2: `docs/experimento/instrucciones-disenadores.md` dice que las líneas solo sirven para unir dos formas (una línea suelta no suena).
 - T-0.1, estándar `core` 0.1.0 sin cambio de versión: el bloque `warmth` lleva sus constantes como datos (`chroma_full: 40`, `hue_deg: 55`) para que el código no las escriba a mano. La fórmula y el resultado no cambian.

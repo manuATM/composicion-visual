@@ -22,6 +22,7 @@ import timeOnsetDuration from '../../../../standard/golden/time_onset_duration.j
 import timeRestGap from '../../../../standard/golden/time_rest_gap.json?raw';
 import valenceDarkBlue from '../../../../standard/golden/valence_dark_blue.json?raw';
 import valenceLightYellow from '../../../../standard/golden/valence_light_yellow.json?raw';
+import voiceGroupingOctaveLeap from '../../../../standard/golden/voice_grouping_octave_leap.json?raw';
 import voiceGroupingTwoClusters from '../../../../standard/golden/voice_grouping_two_clusters.json?raw';
 import type { Project } from '../model/project';
 
@@ -42,6 +43,7 @@ const RAW: Record<string, string> = {
   pitch_vertical_ascending: pitchVerticalAscending,
   pitch_vertical_mirror: pitchVerticalMirror,
   voice_grouping_two_clusters: voiceGroupingTwoClusters,
+  voice_grouping_octave_leap: voiceGroupingOctaveLeap,
   articulation_lines: articulationLines,
   harmony_zones: harmonyZones,
   valence_light_yellow: valenceLightYellow,

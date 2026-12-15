@@ -31,7 +31,7 @@
     "bars": [
       {
         "index": 0,
-        "chord": "V",
+        "chord": "IV",
         "source": "auto"
       },
       {
@@ -57,7 +57,7 @@
       "voice": "melody",
       "onsetBeats": 0,
       "durationBeats": 4,
-      "midi": 74,
+      "midi": 72,
       "velocity": 49,
       "program": 65,
       "instrument": "alto_sax",
@@ -94,8 +94,7 @@
         "voice.grouping",
         "timbre.angularity",
         "character.energy",
-        "dynamics.size",
-        "correction.cadence"
+        "dynamics.size"
       ]
     }
   ],
