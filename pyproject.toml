@@ -1,0 +1,44 @@
+# █▄   ▄█   █   █    ███
+# █ █ █ █   █   █   █   █
+# █  █  █   █████   █████
+# █     █ . █   █ . █   █ .
+# █     █ . █   █ . █   █ .
+#
+# Página hecha por M.H.A.
+
+[project]
+name = "composicion-visual"
+version = "0.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["cv-experiment", "cv-analysis"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["experiment/analysis", "services/analysis"]
+
+[tool.uv.sources]
+cv-experiment = { workspace = true }
+cv-analysis = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["experiment/analysis/tests", "services/analysis/tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pyright]
+include = ["experiment/analysis", "services/analysis"]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"
+venvPath = "."
+venv = ".venv"

@@ -15,7 +15,7 @@ App web que convierte diseños en música y canciones en diseños. La especifica
 - El estándar son datos: `standard/*.yaml`. Ninguna correspondencia música–imagen va escrita a mano en el código; el código lee el YAML.
 - Marcas de la SPEC: [DECISIÓN] se aplica tal cual; [VALIDAR] se implementa con un valor provisional en configuración y me avisas; [PREGUNTAR] significa parar y preguntarme.
 - Determinismo: el mismo diseño con la misma versión del estándar da siempre la misma música. Nada aleatorio sin semilla fija.
-- Solo licencias permisivas (MIT, BSD, Apache-2.0, ISC). Cada dependencia nueva va a `THIRD_PARTY_LICENSES.md` con su licencia comprobada. Única excepción aprobada: Verovio (LGPL), en la fase 2.
+- Licencias. Permitidas en todo: MIT, BSD, Apache-2.0, ISC, 0BSD, BlueOak-1.0.0, CC0 y Python-2.0. CC-BY-4.0, solo para datos. MPL-2.0, solo en dependencias de desarrollo o construcción que no acaban en el bundle. Cada dependencia nueva va a `THIRD_PARTY_LICENSES.md` con su licencia comprobada. `pnpm check:licenses` aplica la regla a Node. Única excepción aprobada: Verovio (LGPL), en la fase 2. Detalle en `docs/adr/0001-herramientas-base.md`.
 - Los audios y los datos del experimento no salen del equipo, salvo las respuestas de la encuesta, que van a OSF con DataPipe.
 - Secretos (ids de DataPipe, tokens) en archivos de configuración ignorados por git, nunca en el código.
 
@@ -32,10 +32,14 @@ App web que convierte diseños en música y canciones en diseños. La especifica
 - Comentarios cortos, en primera persona e informales, como los escribe el autor (por ejemplo: `// aquí saco la energía de la paleta`). Sin tono de IA ni explicaciones obvias.
 - Nombres de código en inglés; textos de la interfaz en español.
 
-## Comandos (se completan en P-0.0)
+## Comandos
 
-- `pnpm install` · `pnpm dev` · `pnpm test` · `pnpm lint`
-- `uv sync` · `uv run pytest` (análisis del experimento y servicio de la fase 3)
+Hace falta Node 22.12 o superior, pnpm 12 y uv.
+
+- `pnpm install` · `pnpm dev` (abre la app en el navegador) · `pnpm build`
+- `pnpm test` (Vitest) · `pnpm test:e2e` (Playwright; la primera vez, `pnpm exec playwright install chromium`)
+- `pnpm lint` (Biome) · `pnpm format` (aplica los arreglos de Biome) · `pnpm typecheck` · `pnpm typecheck:py` (pyright) · `pnpm check:licenses`
+- `uv sync` · `uv run pytest` · `uv run ruff check` · `uv run ruff format`
 
 ## Mapa del repositorio
 

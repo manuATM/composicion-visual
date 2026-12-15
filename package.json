@@ -1,0 +1,28 @@
+{
+  "name": "composicion-visual",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @cv/web dev",
+    "build": "pnpm --filter @cv/web build",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc -p tsconfig.json && pnpm -r --workspace-concurrency=1 typecheck",
+    "typecheck:py": "pyright",
+    "check:licenses": "node tools/check-licenses.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.0.0",
+    "pyright": "^1.1.414",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

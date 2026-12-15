@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "types": ["node"]
+  },
+  "include": ["tests", "tools", "*.ts", "apps/web/vite.config.ts", "apps/web/e2e"]
+}
