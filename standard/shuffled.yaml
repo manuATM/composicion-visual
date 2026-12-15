@@ -1,0 +1,54 @@
+# Mapeo barajado · condición de control del experimento de la fase 0
+# Misma maquinaria y mismas correcciones que v0; solo cambia qué rasgo visual manda en cada rasgo musical.
+# La permutación está escrita aquí, así que al ejecutar no hay nada aleatorio.
+#
+# Cómo se aplica (detalle en standard/README.md):
+# - Cada override sustituye los campos que nombra; un mapa dentro de fn se sustituye entero, no se mezcla.
+# - rank_remap: primero se calculan los valores como en v0 y después se reparten entre los elementos
+#   según el orden del nuevo rasgo visual (empates por id). Las dos músicas usan exactamente los mismos valores
+#   y solo cambia a qué elemento le toca cada uno.
+
+id: shuffled
+version: 0.1.0
+extends: core@0.1.0
+purpose: experiment_control
+
+overrides:
+  - id: time.duration
+    visual: element.center_y            # antes: anchura
+    fn: { type: rank_remap, scope: design }
+
+  - id: pitch.vertical
+    visual: element.width               # antes: posición vertical
+    fn: { type: rank_remap, scope: voice }
+
+  - id: character.valence               # el modo sale de los rasgos de la energía
+    fn: { weights: { C: 0.36, a: 0.37, L: -0.27 } }
+
+  - id: character.energy                # el tempo y la dinámica salen de los rasgos de la valencia
+    fn: { weights: { L: 0.51, b: 0.49 } }
+
+  - id: dynamics.size
+    visual: element.angularity          # antes: tamaño
+    fn: { type: rank_remap, scope: design }
+
+  - id: timbre.angularity
+    visual: element.area_ratio          # antes: angulosidad; las familias de v0 se reparten por el área media de cada voz
+    fn: { type: rank_remap, scope: voices }
+
+  - id: harmony.zones                   # funciones al revés
+    fn: { map: { near: dominant, mid: subdominant, far: tonic } }
+
+  - id: articulation.lines              # ligado y picado al revés
+    fn: { map: { solid: staccato, dashed: legato } }
+
+# Se quedan como en v0: el esqueleto temporal (inicio y silencios), las voces y las reglas emergentes o menores.
+unchanged:
+  - time.onset
+  - time.rest
+  - voice.grouping
+  - motif.repeat
+  - timbre.warmth
+  - rhythm.density
+  - timbre.texture
+  - typography.accent

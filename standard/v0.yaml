@@ -1,0 +1,353 @@
+# Estándar de correspondencias v0 · Composición visual
+# Qué rasgo visual da qué rasgo musical, con qué fórmula y con cuánta evidencia.
+# La explicación está en docs/SPEC.md (secciones 3 y 8) y en standard/README.md.
+# Lo marcado [VALIDAR] es provisional hasta el experimento de la fase 0.
+
+id: core
+version: 0.1.0
+name: Estándar v0
+status: provisional
+rounding: half_up            # 2,5 redondea a 3 en todo el estándar (ojo: round() de Python no lo hace)
+
+# Lienzo y tiempo
+canvas:
+  default_size: [1600, 900]
+  duration_beats: 16         # el ancho del lienzo son 4 compases de 4/4 [DECISIÓN v0]
+  meter: [4, 4]
+  grid_beats: 0.25           # rejilla de semicorcheas
+  default_background: { L: 100, a: 0, b: 0 }   # blanco donde no hay zonas
+
+# Referencia para tipificar los colores CIELAB (z = (valor − media) / desviación). [VALIDAR]
+reference:
+  lab:
+    L: { mean: 50, sd: 20 }
+    a: { mean: 0, sd: 30 }
+    b: { mean: 0, sd: 30 }
+    C: { mean: 35, sd: 20 }
+
+# Rasgos visuales que pueden leer las reglas (campo `visual`)
+features:
+  element.left: "x del borde izquierdo / ancho del lienzo"
+  element.width: "ancho / ancho del lienzo"
+  element.center_y: "1 − (y del centro / alto del lienzo): 0 abajo, 1 arriba"
+  element.area_ratio: "log2(área / área mediana de los elementos que suenan), recortado a [−2, 2]"
+  element.angularity: "0 redondo, 1 anguloso (bloque angularity)"
+  element.warmth: "de −1 frío a 1 cálido (bloque warmth)"
+  element.texture: "texture.amount; 0 si no hay textura"
+  element.line_style: "solid o dashed; solo líneas que unen dos elementos"
+  element.text_weight: "peso de la fuente, de 100 a 900; solo texto"
+  palette.lab: "media CIELAB ponderada por área (bloque palette)"
+  zone.hue_relation: "distancia de tono en grados entre la zona y el tono base"
+  group: "voces que salen del bloque grouping"
+
+palette:
+  weights: { elements: 1.0, zones: 0.5, background: 0.5 }   # el fondo pesa la mitad para que no lo decida todo [VALIDAR]
+  neutral_chroma: 8          # con C* < 8 un color no tiene tono (gris, blanco o negro)
+  base_hue: largest_chromatic_element   # tono base: el color con tono que más área ocupa entre los elementos
+  no_base_hue: auto          # sin tono base, las zonas se tratan como automáticas
+
+warmth:
+  # convención propia: cálido = naranja, frío = azul verdoso; los grises son neutros
+  formula: "min(1, C*/40) · cos(h − 55°)"   # h = tono CIELAB en grados, atan2(b*, a*)
+
+angularity:
+  presets:                   # formas de la biblioteca de la fase 0 [VALIDAR]
+    circle: 0.0
+    ellipse: 0.05
+    rounded_rect: 0.25
+    rect: 0.5
+    triangle: 0.85
+    star: 0.95
+    zigzag: 1.0
+  polygon: "clamp((media de |ángulo exterior| en grados − 40) / 95, 0, 1) · (1 − redondez de las esquinas)"
+
+dynamics:
+  steps: [pp, p, mp, mf, f, ff]
+  velocity: { pp: 33, p: 49, mp: 64, mf: 80, f: 96, ff: 112 }
+
+voices:
+  max: 4
+  roles_by_count:            # la voz más alta es la melodía y la más baja, el bajo
+    "1": [melody]
+    "2": [melody, bass]
+    "3": [melody, harmony, bass]
+    "4": [melody, countermelody, harmony, bass]
+  register_center_midi: { melody: 74, countermelody: 67, harmony: 60, bass: 43 }   # [VALIDAR]
+  monophonic: [melody, bass] # en estas voces una nota corta la anterior
+  max_simultaneous: { countermelody: 2, harmony: 3 }
+
+grouping:
+  manual_groups_first: true
+  algorithm: dbscan
+  # distancia con pesos: el tiempo (x) separa poco y la altura (y) mucho
+  weights: { x: 0.25, y: 1.0, delta_e: 0.004, angularity: 0.2 }
+  eps: 0.12
+  min_samples: 1
+  lines_join: true           # dos elementos unidos por una línea van a la misma voz
+  merge_until_max: true      # con más de 4 grupos, el más pequeño se une al más cercano en altura
+
+# Programas General MIDI contados desde 0 (el número que va en el mensaje MIDI).
+# Rangos en notas MIDI, sonido real. [VALIDAR] con músicos.
+instruments:
+  flute: { program: 73, range: [60, 96] }
+  clarinet: { program: 71, range: [50, 91] }
+  piano: { program: 0, range: [21, 108] }
+  marimba: { program: 12, range: [45, 96] }
+  french_horn: { program: 60, range: [35, 77] }
+  alto_sax: { program: 65, range: [49, 81] }
+  cello: { program: 42, range: [36, 76] }
+  nylon_guitar: { program: 24, range: [40, 83] }
+  acoustic_bass: { program: 32, range: [28, 55] }
+  trumpet: { program: 56, range: [54, 82] }
+  trombone: { program: 57, range: [40, 72] }
+  tuba: { program: 58, range: [28, 58] }
+
+# El reparto de familias de SPEC 3.3 es orientativo; en la fase 0 manda este bloque
+# (sin percusión y con un instrumento grave en cada familia).
+ensembles:
+  experiment:                # conjunto de la fase 0, sin percusión [DECISIÓN]
+    soft: { melody: flute, countermelody: clarinet, harmony: piano, bass: acoustic_bass }
+    mixed: { melody: alto_sax, countermelody: cello, harmony: nylon_guitar, bass: cello }
+    harsh: { melody: trumpet, countermelody: trombone, harmony: trombone, bass: tuba }
+default_ensemble: experiment
+
+harmony:
+  key_default: C             # sin análisis ni elección del usuario [DECISIÓN]
+  scales:
+    major: [0, 2, 4, 5, 7, 9, 11]
+    minor: [0, 2, 3, 5, 7, 8, 10]     # menor natural; en el acorde de V sube la sensible
+  chords:                    # clases de altura desde la tónica
+    major: { I: [0, 4, 7], ii: [2, 5, 9], IV: [5, 9, 0], V: [7, 11, 2], vi: [9, 0, 4] }
+    minor: { i: [0, 3, 7], iv: [5, 8, 0], V: [7, 11, 2], VI: [8, 0, 3], III: [3, 7, 10] }
+  function_chord:
+    major: { tonic: I, subdominant: IV, dominant: V }
+    minor: { tonic: i, subdominant: iv, dominant: V }
+  auto:                      # compases sin zona
+    method: viterbi
+    chord_per: bar
+    candidates: { major: [I, ii, IV, V, vi], minor: [i, iv, V, VI, III] }
+    score: "notas de la melodía que caen en el acorde; peso doble en las partes fuertes"
+    transition_bonus: { "V->I": 1.0, "V->i": 1.0, "IV->V": 0.5, "iv->V": 0.5, "ii->V": 0.5, "IV->I": 0.5, "iv->i": 0.5, "V->vi": 0.3, "V->VI": 0.3 }
+    sound: false             # los acordes automáticos corrigen pero no suenan: todo lo que suena se ve [VALIDAR]
+  zone_chords:               # las zonas sí suenan, con el instrumento de armonía de la familia que más área ocupa
+    sound: true
+    pattern_edges: [-0.5, 0.5]           # según la energía E de la paleta
+    patterns: [whole, half, quarter]     # E < −0,5: un acorde por compás; hasta 0,5: dos; más: cuatro
+    voicing: close
+    register_center_midi: 60
+    velocity_offset_steps: -1
+
+articulation:
+  legato: { duration: until_next_onset }   # dura hasta la siguiente nota de la voz
+  staccato: { duration_factor: 0.5 }
+
+tempo_words:                 # un texto con una de estas palabras fija el tempo (sin tildes ni mayúsculas)
+  largo: 60
+  adagio: 70
+  andante: 92
+  moderato: 114
+  allegro: 138
+  presto: 160
+
+correction:                  # va al final y es igual en v0 y en el barajado
+  scale_quantize: { tie: down }          # cada altura a la nota de la escala más cercana
+  minor_dominant_leading_tone: true      # en menor, durante V el 7.º grado sube medio tono
+  chord_snap:
+    voices: [countermelody, harmony, bass]
+    beats: [0, 2]                        # partes fuertes de 4/4, contando desde 0
+    to: nearest_chord_tone
+  min_duration_beats: 0.25
+  max_simultaneous_notes: 8
+  range: octave_fold                     # fuera del registro del instrumento se mueve por octavas
+  cadence: { final_bar_chord: tonic, melody_last_note: chord_tone }
+  outside_canvas: mute_and_warn
+
+render:                      # fragmentos del experimento
+  sample_rate: 44100
+  clip_seconds: 12
+  loop_to_fill: true         # si la pieza dura menos de 12 s, se repite
+  fade_in_ms: 20
+  fade_out_ms: 1000
+  loudness_lufs: -23
+  max_peak_dbfs: -1
+  soundfont: MuseScore_General.sf3
+
+rules:
+  # ---------- Capa estructural ----------
+  - id: time.onset
+    layer: structural
+    visual: element.left
+    musical: note.onset
+    direction: both
+    level: C
+    sources: []
+    fn: { type: grid, scale_beats: canvas.duration_beats, grid_beats: 0.25 }
+    tests: ["golden/time_onset_duration.json"]
+    notes: "Convención de la partitura y del piano roll. Con la siguiente regla forma la primera fila de la tabla de SPEC 3.2."
+
+  - id: time.duration
+    layer: structural
+    visual: element.width
+    musical: note.duration
+    direction: both
+    level: C
+    sources: []
+    fn: { type: span, scale_beats: canvas.duration_beats, grid_beats: 0.25, min_beats: 0.25 }
+    tests: ["golden/time_onset_duration.json"]
+
+  - id: pitch.vertical
+    layer: structural
+    visual: element.center_y
+    musical: note.pitch
+    direction: both
+    level: A
+    sources: ["10.1167/10.1.6", "10.1073/pnas.1322705111"]
+    fn: { type: scale_quantize, semitones_per_canvas: 30, center: voices.register_center_midi }
+    tests: ["golden/pitch_vertical_ascending.json", "golden/pitch_vertical_mirror.json"]
+    notes: "altura = centro del papel de la voz + 30 · (y − 0,5); después escala y registro."
+
+  - id: time.rest
+    layer: structural
+    visual: element.left
+    musical: note.rest
+    direction: both
+    level: C
+    sources: []
+    fn: { type: emergent }
+    tests: ["golden/time_rest_gap.json"]
+    notes: "Sale sola de inicio y duración: un hueco en el lienzo es un silencio."
+
+  - id: voice.grouping
+    layer: structural
+    visual: group
+    musical: voice.membership
+    direction: both
+    level: B
+    sources: ["10.7551/mitpress/1486.001.0001"]
+    fn: { type: dbscan, params: grouping }
+    tests: ["golden/voice_grouping_two_clusters.json"]
+    notes: "Bregman describe la agrupación auditiva; aplicarla así es decisión de diseño."
+
+  - id: articulation.lines
+    layer: structural
+    visual: element.line_style
+    musical: note.articulation
+    direction: both
+    level: C
+    sources: []
+    fn: { type: map, map: { solid: legato, dashed: staccato } }
+    tests: ["golden/articulation_lines.json"]
+
+  - id: harmony.zones
+    layer: structural
+    visual: zone.hue_relation
+    musical: bar.function
+    direction: both
+    level: C
+    sources: []
+    fn: { type: hue_relation, near_deg: 30, mid_deg: 90, map: { near: tonic, mid: subdominant, far: dominant } }
+    tests: ["golden/harmony_zones.json"]
+    notes: "Zona neutra (C* < 8): tónica. La zona con papel fijado a mano manda."
+
+  - id: motif.repeat
+    layer: structural
+    visual: element.center_y
+    musical: phrase.shape
+    direction: both
+    level: C
+    sources: []
+    fn: { type: emergent }
+    tests: ["golden/pitch_vertical_mirror.json"]
+    notes: "Un motivo repetido suena repetido y uno reflejado en vertical suena invertido, sin código propio."
+
+  # ---------- Capa expresiva ----------
+  - id: character.valence
+    layer: expressive
+    visual: palette.lab
+    musical: piece.mode
+    direction: both
+    level: B
+    sources: ["10.1073/pnas.1212562110", "10.1177/2041669518808535"]
+    fn: { type: linear_z, weights: { L: 0.51, b: 0.49 }, thresholds: [-0.1, 0.1], between: sign }
+    tests: ["golden/valence_light_yellow.json", "golden/valence_dark_blue.json"]
+    notes: "Pesos proporcionales a las correlaciones con claridad (0,484) y amarillo (0,466) en Whiteford 2018. Entre umbrales decide el signo."
+
+  - id: character.energy
+    layer: expressive
+    visual: palette.lab
+    musical: [piece.tempo, piece.dynamics, zone_chords.pattern]
+    direction: both
+    level: B
+    sources: ["10.1177/2041669518808535", "10.1073/pnas.1212562110"]
+    fn:
+      type: linear_z
+      weights: { C: 0.36, a: 0.37, L: -0.27 }
+      tempo: { center: 110, span: 50, min: 60, max: 160 }   # 110 + 50 · tanh(E)
+      dynamics: { center_index: 2.5, span_index: 2.5 }      # índice = redondeo(2,5 + 2,5 · tanh(E)) sobre pp…ff
+    tests: ["golden/energy_saturated_red.json", "golden/energy_pale.json"]
+    notes: "Pesos proporcionales a las correlaciones con saturación (0,720), rojo (0,755) y oscuridad (0,549) en Whiteford 2018."
+
+  - id: timbre.angularity
+    layer: expressive
+    visual: element.angularity
+    musical: voice.instrument_family
+    direction: both
+    level: B
+    sources: ["10.3389/fnhum.2014.00352", "10.1163/22134808-bja10067"]
+    fn: { type: bins, edges: [0.33, 0.66], classes: [soft, mixed, harsh], aggregate: area_weighted_mean_per_voice }
+    tests: ["golden/timbre_round_vs_angular.json"]
+
+  - id: timbre.warmth
+    layer: expressive
+    visual: element.warmth
+    musical: voice.instrument_family
+    direction: design_to_music
+    level: B
+    sources: ["10.3389/fnhum.2014.00352"]
+    fn: { type: shift, target: element.angularity, amount: 0.15 }
+    tests: ["golden/timbre_warmth_shift.json"]
+    notes: "Refuerzo débil: angulosidad efectiva = angulosidad + 0,15 · calidez, recortada a [0, 1]."
+
+  - id: dynamics.size
+    layer: expressive
+    visual: element.area_ratio
+    musical: note.velocity
+    direction: both
+    level: C
+    sources: []
+    fn: { type: steps, steps_per_log2: 1, max_steps: 2, relative_to: piece.dynamics }
+    tests: ["golden/dynamics_size.json"]
+    notes: "Relacionado: Anikin 2018 (10.3758/s13414-018-01639-7) asocia volumen y prominencia visual; no prueba esta regla."
+
+  - id: rhythm.density
+    layer: expressive
+    visual: element.area_ratio
+    musical: piece.note_density
+    direction: both
+    level: C
+    sources: []
+    fn: { type: emergent }
+    tests: []
+    notes: "Hipótesis propia. En v0 cada elemento es una nota, así que más elementos ya es más densidad rítmica."
+
+  - id: timbre.texture
+    layer: expressive
+    visual: element.texture
+    musical: note.timbre_roughness
+    direction: design_to_music
+    level: C
+    sources: []
+    fn: { type: midi_cc, cc: { "74": [64, 127], "71": [64, 100] } }
+    tests: []
+    notes: "Hipótesis de Giannakis (2006), citada en Adeli 2014. [VALIDAR] que SpessaSynth y la SoundFont respondan a CC74 y CC71; si no, en v0 la textura no suena y se apunta en docs/dead-ends.md."
+
+  - id: typography.accent
+    layer: expressive
+    visual: element.text_weight
+    musical: [note.accent, piece.tempo]
+    direction: both
+    level: C
+    sources: []
+    fn: { type: text, accent_min_weight: 600, accent_steps: 1, tempo_words: tempo_words }
+    tests: []
+    notes: "Un texto con peso 600 o más sube un escalón las notas que empiezan bajo él. Una palabra de tempo fija el tempo."

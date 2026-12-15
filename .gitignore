@@ -1,0 +1,34 @@
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+playwright-report/
+test-results/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.local.json
+experiment/stimuli/salt.txt
+
+# SoundFont: la descarga un script
+*.sf2
+*.sf3
+
+# Audio pesado: masters WAV del experimento
+experiment/stimuli/wav/
+
+# Datos del experimento: llegan de OSF y se publican allí
+experiment/data/
+
+# Sistema
+.DS_Store
+Thumbs.db
