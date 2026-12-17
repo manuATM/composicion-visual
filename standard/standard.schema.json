@@ -1224,6 +1224,9 @@
               "pattern": "^10\\.\\d{4,9}\\/\\S+$"
             }
           },
+          "enabled": {
+            "type": "boolean"
+          },
           "fn": {
             "oneOf": [
               {

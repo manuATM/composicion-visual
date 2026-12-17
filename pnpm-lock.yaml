@@ -200,12 +200,21 @@ importers:
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
+      vite:
+        specifier: ^8.4.3
+        version: 8.4.3(@types/node@22.20.8)(yaml@2.9.1)
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@22.20.8)(vite@8.4.3(@types/node@22.20.8)(yaml@2.9.1))
 
   apps/web:
     dependencies:
+      '@cv/audio':
+        specifier: workspace:*
+        version: link:../../packages/audio
+      '@cv/engine':
+        specifier: workspace:*
+        version: link:../../packages/engine
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -221,12 +230,26 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: ^6.3.1
-        version: 6.3.1(vite@8.4.3(@types/node@22.20.8))
+        version: 6.3.1(vite@8.4.3(@types/node@22.20.8)(yaml@2.9.1))
       vite:
         specifier: ^8.4.3
-        version: 8.4.3(@types/node@22.20.8)
+        version: 8.4.3(@types/node@22.20.8)(yaml@2.9.1)
 
-  packages/audio: {}
+  packages/audio:
+    dependencies:
+      '@cv/engine':
+        specifier: workspace:*
+        version: link:../engine
+      spessasynth_core:
+        specifier: 4.4.16
+        version: 4.4.16
+      spessasynth_lib:
+        specifier: 4.4.13
+        version: 4.4.13
+    devDependencies:
+      '@types/node':
+        specifier: ^22.20.8
+        version: 22.20.8
 
   packages/engine:
     dependencies:
@@ -636,6 +659,9 @@ packages:
       picomatch:
         optional: true
 
+  fflate@0.8.3:
+    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
@@ -779,6 +805,16 @@ packages:
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
+
+  spessasynth_core@4.4.16:
+    resolution: {integrity: sha512-2/wq9pcn5ER2/wQxVThX6ARBjL3saMR5SSSD5pGyf5huU/ywbqTRpMWTpNgAtnLtR81OebBQRmInHQZWU2dsSg==}
+
+  spessasynth_lib@4.4.13:
+    resolution: {integrity: sha512-8VYCqSBAsX10dq92P/RtaEgJgHkfpnYjz9M5AI/nWrYUotCEpDFj8rolKzGQ50eNmMOSoeCFs+FjsLNcIay1Tg==}
+
+  stb-vorbis@0.0.8:
+    resolution: {integrity: sha512-Ie2aMUt/su9FkfDefNy0Zmbx1U3/UO8MQU0vpdPfrymgGL4DaWXt17aT6KX7ZjrpLHicij4x+e3pTtGQEP3duw==}
+    engines: {node: '>=18'}
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -1093,10 +1129,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@22.20.8))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@22.20.8)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.3(@types/node@22.20.8)
+      vite: 8.4.3(@types/node@22.20.8)(yaml@2.9.1)
 
   '@vitest/mocker@5.1.2(vite@8.4.3(@types/node@22.20.8)(yaml@2.9.1))':
     dependencies:
@@ -1128,6 +1164,8 @@ snapshots:
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
       picomatch: 4.0.7
+
+  fflate@0.8.3: {}
 
   fsevents@2.3.3:
     optional: true
@@ -1245,6 +1283,17 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
+  spessasynth_core@4.4.16:
+    dependencies:
+      fflate: 0.8.3
+      stb-vorbis: 0.0.8
+
+  spessasynth_lib@4.4.13:
+    dependencies:
+      spessasynth_core: 4.4.16
+
+  stb-vorbis@0.0.8: {}
+
   std-env@4.3.0: {}
 
   tinybench@6.2.5: {}
@@ -1280,18 +1329,6 @@ snapshots:
       '@typescript/typescript-win32-x64': 7.0.2
 
   undici-types@6.21.0: {}
-
-  vite@8.4.3(@types/node@22.20.8):
-    dependencies:
-      lightningcss: 1.33.0
-      picomatch: 4.0.7
-      postcss: 8.5.35
-      rolldown: 1.4.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 22.20.8
-      fsevents: 2.3.3
-      napi-windows-process-start-time: 0.1.0
 
   vite@8.4.3(@types/node@22.20.8)(yaml@2.9.1):
     dependencies:

@@ -1,6 +1,6 @@
 {
   "case": "1",
-  "status": "provisional",
+  "status": "approved",
   "rules": [
     "time.onset",
     "time.duration"

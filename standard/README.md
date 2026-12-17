@@ -4,7 +4,7 @@ El estándar dice qué rasgo visual da qué rasgo musical. Vive aquí, en YAML, 
 
 | Archivo | Qué es |
 | --- | --- |
-| `v0.yaml` | El estándar v0 (`core` 0.1.0), con 16 reglas y sus parámetros |
+| `v0.yaml` | El estándar v0 (`core` 0.1.0), con 16 reglas (15 activas) y sus parámetros |
 | `shuffled.yaml` | El mapeo barajado del experimento: hereda de v0 y cambia las parejas |
 | `golden/` | Casos dorados: diseños pequeños y la música que deben dar |
 
@@ -19,6 +19,7 @@ El estándar dice qué rasgo visual da qué rasgo musical. Vive aquí, en YAML, 
 | `direction` | `both` si sirve en los dos sentidos; `design_to_music` si solo de diseño a música |
 | `level` | A, B o C, como en SPEC 3.1 |
 | `sources` | DOIs de los estudios en que se apoya |
+| `enabled` | Opcional; `false` deja la regla documentada pero el motor no la aplica (hoy, `timbre.texture`) |
 | `fn` | La función y sus parámetros |
 | `tests` | Casos dorados que la comprueban |
 

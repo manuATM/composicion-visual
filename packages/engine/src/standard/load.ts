@@ -8,6 +8,7 @@
 Página hecha por M.H.A.
 */
 
+/// <reference path="../raw.d.ts" />
 import { parse } from 'yaml';
 import type { z } from 'zod';
 import shuffledText from '../../../../standard/shuffled.yaml?raw';

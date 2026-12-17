@@ -8,6 +8,7 @@
 Página hecha por M.H.A.
 */
 
+/// <reference path="../raw.d.ts" />
 import articulationLines from '../../../../standard/golden/articulation_lines.json?raw';
 import dynamicsSize from '../../../../standard/golden/dynamics_size.json?raw';
 import energyPale from '../../../../standard/golden/energy_pale.json?raw';
@@ -26,7 +27,7 @@ import voiceGroupingOctaveLeap from '../../../../standard/golden/voice_grouping_
 import voiceGroupingTwoClusters from '../../../../standard/golden/voice_grouping_two_clusters.json?raw';
 import type { Project } from '../model/project';
 
-// los casos dorados de standard/golden; todos provisionales hasta que el autor los escuche en P-0.3
+// los casos dorados de standard/golden; el autor los aprobó escuchándolos en P-0.3
 
 export interface GoldenCase {
   case: string;

@@ -4,9 +4,19 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./node": "./src/node/index.ts",
+    "./browser": "./src/browser/index.ts"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "spessasynth_core": "4.4.16",
+    "spessasynth_lib": "4.4.13",
+    "@cv/engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8"
   }
 }

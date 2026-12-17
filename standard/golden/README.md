@@ -1,6 +1,6 @@
 # Casos dorados del estándar v0
 
-Cada caso es un diseño pequeño en JSON (formato de SPEC 7) y la música que debe dar. El archivo lleva `status` (`provisional` hasta que el autor lo aprueba), las reglas que prueba, la descripción, lo que tiene que salir y el proyecto. La salida completa del motor está en `scores/<caso>.score.json` y se regenera con `pnpm golden:update`; lo que pide la tabla lo comprueban además las pruebas de `packages/engine/src/engine/golden.test.ts`. Claude Code los escribe en P-0.2 y el autor los aprueba escuchándolos en P-0.3. Desde ese momento, cualquier cambio que altere su salida tiene que ser a propósito y quedar en `CHANGELOG.md`.
+Cada caso es un diseño pequeño en JSON (formato de SPEC 7) y la música que debe dar. El archivo lleva `status` (`provisional` hasta que el autor lo aprueba), las reglas que prueba, la descripción, lo que tiene que salir y el proyecto. La salida completa del motor está en `scores/<caso>.score.json` y se regenera con `pnpm golden:update`; lo que pide la tabla lo comprueban además las pruebas de `packages/engine/src/engine/golden.test.ts`. Claude Code los escribe en P-0.2 y el autor los aprueba escuchándolos en P-0.3: los 16 están aprobados desde el 2026-12-17. Desde ese momento, cualquier cambio que altere su salida tiene que ser a propósito y quedar en `CHANGELOG.md`.
 
 Supuestos comunes: lienzo de 1600 × 900, 16 pulsos, tonalidad de Do, conjunto `experiment` y fondo blanco salvo que se diga otra cosa.
 

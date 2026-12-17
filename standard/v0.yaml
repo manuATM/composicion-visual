@@ -341,9 +341,10 @@ rules:
     direction: design_to_music
     level: C
     sources: []
-    fn: { type: midi_cc, cc: { "74": [64, 127], "71": [64, 100] } }
+    enabled: false           # desactivada en v0: con MuseScore_General y SpessaSynth la textura no se oía (docs/dead-ends.md, T-0.3)
+    fn: { type: midi_cc, cc: {} }
     tests: []
-    notes: "Hipótesis de Giannakis (2006), citada en Adeli 2014. [VALIDAR] que SpessaSynth y la SoundFont respondan a CC74 y CC71; si no, en v0 la textura no suena y se apunta en docs/dead-ends.md."
+    notes: "Hipótesis de Giannakis (2006), citada en Adeli 2014. Desactivada en v0 por decisión del autor: CC74 de 64 a 127 y CC71 de 64 a 100 cambiaban el brillo entre 0 y 3 % en casi todos los instrumentos del experimento (ver docs/dead-ends.md). La textura no suena hasta que haya otra forma de hacerla oír."
 
   - id: typography.accent
     layer: expressive

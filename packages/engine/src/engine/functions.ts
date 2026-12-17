@@ -74,7 +74,7 @@ export function steps(log2Ratio: number, fn: FnOf<'steps'>): number {
 
 /** Controladores MIDI: cada uno va de su mínimo a su máximo según el valor (0 a 1). Con 0 no hay nada. */
 export function midiCc(value: number, fn: FnOf<'midi_cc'>): Record<string, number> | undefined {
-  if (!(value > 0)) return undefined;
+  if (!(value > 0) || Object.keys(fn.cc).length === 0) return undefined;
   const out: Record<string, number> = {};
   for (const [cc, [lo, hi]] of Object.entries(fn.cc))
     out[cc] = roundHalfUp(lo + (hi - lo) * clamp(value, 0, 1));

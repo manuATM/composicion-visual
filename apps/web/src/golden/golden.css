@@ -1,0 +1,100 @@
+/*
+█▄   ▄█   █   █    ███
+█ █ █ █   █   █   █   █
+█  █  █   █████   █████
+█     █ . █   █ . █   █ .
+█     █ . █   █ . █   █ .
+
+Página hecha por M.H.A.
+*/
+
+.golden {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+.golden .lead {
+  color: #555;
+}
+.golden .status {
+  min-height: 1.4em;
+  color: #a33;
+}
+.golden .case {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+.golden .case header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.golden .case h2 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+.golden .num {
+  display: inline-block;
+  min-width: 2.2em;
+  padding: 0.1em 0.4em;
+  margin-right: 0.3em;
+  border-radius: 4px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+.golden .buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+.golden button {
+  font: inherit;
+  padding: 0.35em 0.9em;
+  cursor: pointer;
+}
+.golden button[aria-pressed="true"] {
+  background: #2a6;
+  color: #fff;
+}
+.golden .expected {
+  background: #f6f3e8;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+}
+.golden .meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2rem 1rem;
+  margin: 0.5rem 0;
+}
+.golden .meta dt {
+  color: #666;
+}
+.golden .meta dd {
+  margin: 0;
+}
+.golden .warnings {
+  color: #a60;
+}
+.golden table {
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+.golden th,
+.golden td {
+  border-bottom: 1px solid #eee;
+  padding: 0.2rem 0.6rem;
+  text-align: left;
+}
+.golden td.why {
+  color: #666;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}

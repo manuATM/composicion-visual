@@ -216,3 +216,25 @@ test('un diseño vacío da una partitura vacía sin romperse', () => {
   expect(s.meta.voices).toEqual([]);
   expect(GRAY.L).toBe(50);
 });
+
+describe('textura (timbre.texture, desactivada en v0)', () => {
+  const textured = () =>
+    design([shape('a', 0, 0.5, { texture: { kind: 'grain', amount: 1, regularity: 0.5 } })]);
+
+  test('en v0 una forma con textura no lleva CC ni la regla en el «por qué»', () => {
+    const [n] = run(textured()).events.filter((e) => e.voice !== 'zones');
+    expect(n?.cc).toBeUndefined();
+    expect(n?.why).not.toContain('timbre.texture');
+  });
+
+  test('si se reactiva en el YAML, vuelve a dar CC', () => {
+    const on = parseStandard(
+      coreText
+        .replace(/\n\s+enabled: false[^\n]*/, '')
+        .replace('fn: { type: midi_cc, cc: {} }', 'fn: { type: midi_cc, cc: { "74": [32, 64] } }'),
+    );
+    const [n] = designToScore(textured(), on).events.filter((e) => e.voice !== 'zones');
+    expect(n?.cc).toEqual({ '74': 64 });
+    expect(n?.why).toContain('timbre.texture');
+  });
+});

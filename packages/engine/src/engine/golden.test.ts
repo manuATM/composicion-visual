@@ -31,11 +31,11 @@ const degree = (midi: number) => {
 const velocityIndex = (v: number) =>
   (['pp', 'p', 'mp', 'mf', 'f', 'ff'] as const).findIndex((d) => std.dynamics.velocity[d] === v);
 
-describe('casos dorados (provisionales hasta P-0.3)', () => {
-  test('todos están marcados como provisionales y nombran reglas que existen', () => {
+describe('casos dorados (aprobados en P-0.3)', () => {
+  test('todos están aprobados y nombran reglas que existen', () => {
     const ids = new Set(std.rules.map((r) => r.id));
     for (const [name, g] of Object.entries(GOLDEN)) {
-      expect(g.status, name).toBe('provisional');
+      expect(g.status, name).toBe('approved');
       for (const r of g.rules) expect(ids.has(r), `${name}: ${r}`).toBe(true);
     }
   });

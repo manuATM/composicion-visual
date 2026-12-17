@@ -21,6 +21,12 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # la SoundFont (40 MB) se baja una vez y se guarda según su SHA-256
+      - uses: actions/cache@v6.1.0
+        with:
+          path: apps/web/public/soundfont
+          key: soundfont-${{ hashFiles('apps/web/soundfont.sha256') }}
+      - run: pnpm soundfont
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test

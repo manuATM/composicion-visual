@@ -40,3 +40,9 @@ experiment/data/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# SoundFont y su licencia: las baja pnpm soundfont
+apps/web/public/soundfont/
+
+# WAV de prueba de los casos dorados
+standard/golden/wav/

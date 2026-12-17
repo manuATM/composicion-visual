@@ -17,7 +17,9 @@
     "typecheck:py": "pyright",
     "check:licenses": "node tools/check-licenses.mjs",
     "standard:schema": "vitest run packages/engine/src/standard/json-schema.test.ts -u",
-    "golden:update": "vitest run packages/engine/src/engine/golden.test.ts -u"
+    "golden:update": "vitest run packages/engine/src/engine/golden.test.ts -u",
+    "soundfont": "node tools/soundfont.mjs",
+    "golden:wav": "node tools/run-ts.mjs packages/audio/src/node/golden-wav.ts writeGoldenWavs"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
@@ -25,6 +27,7 @@
     "@types/node": "^22.0.0",
     "pyright": "^1.1.414",
     "typescript": "^7.0.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   }
 }

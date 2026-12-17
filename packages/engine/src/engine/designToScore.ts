@@ -36,7 +36,7 @@ import {
 import { planHarmony, zoneChordEvents } from './harmony';
 import { clamp, nearestIn, pcsFrom, roundHalfUp, tonicPc } from './music';
 import { addWhy, type WorkNote } from './note';
-import { ruleFor, shiftsOf } from './rules';
+import { optionalRuleFor, ruleFor, shiftsOf } from './rules';
 import type { NoteEvent, Score, VoiceInfo, Warning } from './score';
 import { buildVoices } from './voices';
 
@@ -157,7 +157,8 @@ export function designToScore(project: Project, std: Standard): Score {
   const durationRule = ruleFor(std, 'note.duration', ['span']);
   const pitchRule = ruleFor(std, 'note.pitch', ['scale_quantize']);
   const velocityRule = ruleFor(std, 'note.velocity', ['steps']);
-  const textureRule = ruleFor(std, 'note.timbre_roughness', ['midi_cc']);
+  // la textura está desactivada en v0 (no se oía): puede no haber regla
+  const textureRule = optionalRuleFor(std, 'note.timbre_roughness', ['midi_cc']);
   const tonicName = project.settings.tonic ?? std.harmony.key_default;
   const tonic = tonicPc(tonicName);
   const scale = pcsFrom(tonic, std.harmony.scales[mode]);
@@ -202,7 +203,9 @@ export function designToScore(project: Project, std: Standard): Score {
       );
       const noteFamily = fixed.family ?? family;
       const noteInst = noteFamily === family ? inst : instrumentOf(noteFamily, voice.role);
-      const cc = midiCc(numericFeature(textureRule.visual, el, ctx), textureRule.fn);
+      const cc = textureRule
+        ? midiCc(numericFeature(textureRule.visual, el, ctx), textureRule.fn)
+        : undefined;
       const n: WorkNote = {
         el,
         role: voice.role,
@@ -224,7 +227,7 @@ export function designToScore(project: Project, std: Standard): Score {
       if (shifted) for (const s of shifts) addWhy(n, s.id);
       addWhy(n, energyRule.id);
       addWhy(n, velocityRule.id);
-      if (cc) addWhy(n, textureRule.id);
+      if (cc && textureRule) addWhy(n, textureRule.id);
       if (fixed.onsetBeats !== undefined) n.onset = fixed.onsetBeats;
       if (fixed.durationBeats !== undefined) n.duration = fixed.durationBeats;
       if (fixed.pitch !== undefined) n.midi = fixed.pitch;

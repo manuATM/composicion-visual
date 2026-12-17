@@ -39,6 +39,7 @@ Hace falta Node 22.12 o superior, pnpm 12 y uv.
 - `pnpm install` · `pnpm dev` (abre la app en el navegador) · `pnpm build`
 - `pnpm test` (Vitest) · `pnpm test:e2e` (Playwright; la primera vez, `pnpm exec playwright install chromium`)
 - `pnpm golden:update` (regenera las salidas de los casos dorados) · `pnpm standard:schema` (regenera el JSON Schema del estándar)
+- `pnpm soundfont` (baja la SoundFont y comprueba su SHA-256; hace falta para oír y renderizar) · `pnpm golden:wav` (los casos dorados en WAV, en `standard/golden/wav/`) · página de escucha: `pnpm dev` y `/golden.html`
 - `pnpm lint` (Biome) · `pnpm format` (aplica los arreglos de Biome) · `pnpm typecheck` · `pnpm typecheck:py` (pyright) · `pnpm check:licenses`
 - `uv sync` · `uv run pytest` · `uv run ruff check` · `uv run ruff format`
 

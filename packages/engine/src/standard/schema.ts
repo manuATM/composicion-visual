@@ -130,6 +130,8 @@ const ruleShape = {
   direction: z.enum(['both', 'design_to_music']),
   level,
   sources: z.array(doi),
+  // una regla desactivada se queda documentada en el YAML pero el motor no la aplica
+  enabled: z.boolean().optional(),
   fn: fnSchema,
   tests: z.array(
     z.string().regex(/^golden\/[\w*.-]+\.json$/, 'se esperaba una ruta como golden/caso.json'),
